@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal website of Ikram Nouri — a dance lover who enjoys music, good shows, and sharing a little bit of her world." />
+  <meta name="theme-color" content="#d96c5a" />
+  <title>Ikram Nouri | Personal Website</title>
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = stored || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Go to homepage">IN</a>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+          <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+          <span class="theme-toggle-text">Dark</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#passions">Passions</a>
+        <a href="#favorites">Favorites</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Ikram Nouri</h1>
+          <p class="hero-role">Dancer, music lover &amp; TV enthusiast</p>
+          <p class="hero-text">
+            Welcome to my little corner of the web. I love expressing myself through dance,
+            getting lost in good music, and unwinding with a great TV show.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#about">Get to know me</a>
+            <a class="btn btn-secondary" href="#contact">Say hello</a>
+          </div>
+          <div class="hero-stats" aria-label="Quick highlights">
+            <div class="stat">
+              <span class="stat-number">💃</span>
+              <span class="stat-label">Dancing</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">🎵</span>
+              <span class="stat-label">Music always on</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">📺</span>
+              <span class="stat-label">TV time</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="profile-card">
+            <div class="profile-glow"></div>
+            <div class="profile-avatar">
+              <span>IN</span>
+            </div>
+            <p class="profile-name">Ikram Nouri</p>
+            <p class="profile-title">Living life with rhythm</p>
+            <div class="profile-badges">
+              <span class="badge">Dance</span>
+              <span class="badge">Music</span>
+              <span class="badge">TV Shows</span>
+            </div>
+            <div class="profile-status">
+              <span class="status-dot"></span>
+              <span>Always up for a good vibe</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About me</p>
+          <h2>A little about who I am</h2>
+          <p class="section-lead">
+            I'm Ikram — someone who finds joy in movement, music, and the stories that bring people together.
+          </p>
+        </div>
+        <div class="about-content">
+          <p>
+            My name is Ikram Nouri. I’m a cheerful and expressive person who loves the simple things
+            that make life feel bright. Dancing is my favorite way to express myself — it gives me
+            energy, confidence, and a sense of freedom.
+          </p>
+          <p>
+            When I’m not dancing, you’ll probably find me listening to music or relaxing with a good
+            TV show. Music sets the mood for my day, and a great series is my perfect way to unwind.
+            This website is a small space to share a bit of my personality and the things I love.
+          </p>
+          <ul class="highlights" aria-label="Highlights">
+            <li>
+              <span class="highlight-label">Passion</span>
+              <span>Dancing and expressing myself through movement</span>
+            </li>
+            <li>
+              <span class="highlight-label">Soundtrack</span>
+              <span>Music is always part of my day</span>
+            </li>
+            <li>
+              <span class="highlight-label">Downtime</span>
+              <span>Watching TV shows and discovering new stories</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="passions">
+      <div class="container">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">My passions</p>
+            <h2>The things I love</h2>
+            <p class="section-lead">A few of the things that make me, me.</p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">💃</div>
+            <h3>Dancing</h3>
+            <p>Dancing is my happy place. It’s how I express myself, stay active, and feel free.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">🎧</div>
+            <h3>Music</h3>
+            <p>Music inspires me every day. The right song can lift my mood and spark my energy.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">📺</div>
+            <h3>Watching TV</h3>
+            <p>I love getting into a good show — it’s the perfect way to relax and enjoy a story.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">✨</div>
+            <h3>Good Vibes</h3>
+            <p>I enjoy positive energy, creativity, and making everyday moments feel a little special.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="favorites">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">My favorites</p>
+            <h2>A glimpse into my world</h2>
+            <p class="section-lead">A few little things that bring me joy.</p>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card">
+            <div class="card-top">
+              <p class="card-tag">Dance</p>
+              <h3>Moving to the rhythm</h3>
+              <p class="card-text">
+                Whether it’s learning new moves or just dancing for fun, movement is one of my favorite ways to feel confident and alive.
+              </p>
+            </div>
+            <div class="card-bottom">
+              <ul class="card-meta">
+                <li>Energy</li>
+                <li>Expression</li>
+                <li>Joy</li>
+              </ul>
+              <p class="card-note">My happy place</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <p class="card-tag">Music</p>
+              <h3>Playlists for every mood</h3>
+              <p class="card-text">
+                I love discovering songs that match my mood — from upbeat tracks that make me want to dance to calm melodies for relaxing.
+              </p>
+            </div>
+            <div class="card-bottom">
+              <ul class="card-meta">
+                <li>Feel-good</li>
+                <li>Inspiration</li>
+                <li>Rhythm</li>
+              </ul>
+              <p class="card-note">Always listening</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <p class="card-tag">TV</p>
+              <h3>Stories I love to watch</h3>
+              <p class="card-text">
+                A good TV show is my favorite way to unwind. I enjoy getting wrapped up in characters, stories, and memorable moments.
+              </p>
+            </div>
+            <div class="card-bottom">
+              <ul class="card-meta">
+                <li>Drama</li>
+                <li>Fun</li>
+                <li>Relaxing</li>
+              </ul>
+              <p class="card-note">Perfect downtime</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-intro">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's connect</h2>
+          <p class="section-lead">
+            Want to say hi or share a song, a show recommendation, or a good vibe? I’d love to hear from you.
+          </p>
+          <div class="contact-details">
+            <p><span class="detail-label">Name</span> Ikram Nouri</p>
+            <p><span class="detail-label">Location</span> Available online</p>
+            <p><span class="detail-label">Email</span> <a class="contact-link" href="mailto:ikram.nouri@example.com">ikram.nouri@example.com</a></p>
+          </div>
+          <p class="contact-note">Tip: replace the email address with your real one when you're ready.</p>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+            <p class="field-error" id="error-name" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+            <p class="field-error" id="error-email" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            <p class="field-error" id="error-message" aria-live="polite"></p>
+          </div>
+
+          <button class="btn btn-primary btn-full" type="submit">Send message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Ikram Nouri. Made with love.</p>
+      <div class="footer-links">
+        <a class="back-to-top" href="#home">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
